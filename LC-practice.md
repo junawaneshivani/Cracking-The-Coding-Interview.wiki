@@ -1,4 +1,3 @@
-# LC-practice
 Links to LeetCode practice questions
 
 ## Arrays
